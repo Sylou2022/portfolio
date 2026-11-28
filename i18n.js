@@ -58,6 +58,10 @@ window.I18N = {
 
     "projects.title": "Projects that show impact,<br>not just tools.",
 
+    "clairdata.role": "Creator and Product Owner · Data & AI",
+    "clairdata.text": "ClairData IA brings data quality checks and AI-assisted analysis into one workspace. Import an Excel or CSV file or connect a data source. Spot duplicates and missing values, then ask questions in plain language. Business teams can verify figures, explore forecasts and share their findings in a report.",
+    "clairdata.open": "Try ClairData IA",
+
     "p1.label": "Experience · UGIPS Gestion (AXA)",
     "p1.title": "NLP and customer quality management",
     "p1.text": "Over 10,000 customer feedback items from transcribed calls, turned into indicators that guide management actions.",
